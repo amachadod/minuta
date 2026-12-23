@@ -10,7 +10,7 @@ Tasks can also go to a **CRM** (customer relationship management system, like Hu
 
 **Who it's for:** sales, account management, customer success and marketing teams who lose next steps between the call and the task list.
 
-👉 **[Try the live demo](https://amachadod.github.io/minuta/)**: eight example calls from five teams. Switch between **Issue tracker** (the Linear issues) and **CRM** (HubSpot-style tasks and a follow-up email draft).
+👉 **[Try the live demo](https://amachadod.github.io/oficio/#minuta)**: eight example calls from five teams. Switch between **Issue tracker** (the Linear issues) and **CRM** (HubSpot-style tasks and a follow-up email draft).
 
 *Portfolio project by Alberto Machado Domínguez. The companies and calls in the examples are fictional.*
 
@@ -215,7 +215,7 @@ Node.js 20+, no dependencies. Claude Messages API with forced tool use for struc
 
 Alberto Machado Domínguez: advertising and PR graduate (Universidad Complutense de Madrid) with experience in account management, paid media and content. Based in Lisbon. I build tools like this to remove the busywork between client conversations and delivery. See also [Plano](https://github.com/amachadod/plano), a paid media planner.
 
-See how it fits together: [https://amachadod.github.io/ai-front-desk/](https://amachadod.github.io/ai-front-desk/)
+Part of [Oficio](https://amachadod.github.io/oficio/), nine tools that work together.
 
 ## License
 

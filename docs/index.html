@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+// This demo lives inside Oficio now: opened on its own, it sends you there. Inside Oficio, links to other pages open in a new tab.
+if (top === self) { if (location.hostname === "amachadod.github.io") location.replace("https://amachadod.github.io/oficio/#minuta"); }
+else addEventListener("click", (e) => { const a = e.target.closest?.("a[href]"); if (a && /^http/.test(a.href) && a.origin + a.pathname !== location.origin + location.pathname) { a.target = "_blank"; a.rel = "noopener"; } }, true);
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Minuta</title>
 <meta name="description" content="Minuta turns every call into tasks for the right team. Granola records the call, Claude extracts the work using a team playbook, and the tasks land in Linear.">
@@ -278,7 +283,7 @@ footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);display
 
   <footer>
     <span>Minuta · MIT licence · Alberto Machado Domínguez · <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=albertomachdom@gmail.com" target="_blank" rel="noopener">albertomachdom@gmail.com</a></span>
-    <span>Part of a suite: <a href="https://amachadod.github.io/ai-front-desk/">see how it fits together</a> · The companies, people and calls in the demo are fictional.</span>
+    <span>Part of <a href="https://amachadod.github.io/oficio/">Oficio</a> · The companies, people and calls in the demo are fictional.</span>
     <span>Granola, Claude, Linear, HubSpot and Zapier are trademarks of their owners. Minuta is an independent project.</span>
   </footer>
 </div>
